@@ -2,24 +2,45 @@
   "providers": [
     {
       "type": "bitmap",
-      "file": "minecraft:font/icons/alliance_red.png",
+      "file": "minecraft:font/icons/alliance/alliance_red.png",
       "ascent": 8,
       "height": 8,
       "chars": ["\uE100"]
     },
     {
       "type": "bitmap",
-      "file": "minecraft:font/icons/alliance_green.png",
+      "file": "minecraft:font/icons/alliance/alliance_red_simple.png",
       "ascent": 8,
       "height": 8,
       "chars": ["\uE101"]
     },
     {
       "type": "bitmap",
-      "file": "minecraft:font/icons/alliance_blue.png",
+      "file": "minecraft:font/icons/alliance/alliance_green.png",
       "ascent": 8,
       "height": 8,
       "chars": ["\uE102"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/alliance/alliance_green_simple.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": ["\uE103"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/alliance/alliance_blue.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": ["\uE104"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/icons/alliance/alliance_blue_simple.png",
+      "ascent": 8,
+      "height": 8,
+      "chars": ["\uE105"]
     },
     {
       "type": "bitmap",
