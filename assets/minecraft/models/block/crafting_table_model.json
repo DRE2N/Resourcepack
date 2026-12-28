@@ -2,10 +2,10 @@
 	"format_version": "1.21.11",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"1": "block/crafting_table/crafting_table_table_top",
-		"2": "block/crafting_table/crafting_table_legs",
-		"3": "block/crafting_table/crafting_table_strive",
-		"particle": "block/crafting_table/crafting_table_table_top"
+		"1": {"sprite": "block/crafting_table/crafting_table_table_top", "force_translucent": true},
+		"2": {"sprite": "block/crafting_table/crafting_table_legs", "force_translucent": true},
+		"3": {"sprite": "block/crafting_table/crafting_table_strive", "force_translucent": true},
+		"particle": {"sprite": "block/crafting_table/crafting_table_table_top", "force_translucent": true}
 	},
 	"elements": [
 		{
