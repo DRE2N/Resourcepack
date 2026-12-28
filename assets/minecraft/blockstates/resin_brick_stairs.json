@@ -31,7 +31,7 @@
       "y": 90
     },
     "facing=east,half=top,shape=outer_left": {
-      "model": "eminecraft:block/roof_tiles_stairs_outer",
+      "model": "minecraft:block/roof_tiles_stairs_outer",
       "uvlock": true,
       "x": 180
     },

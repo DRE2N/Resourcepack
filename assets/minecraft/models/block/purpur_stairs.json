@@ -1,8 +1,8 @@
 {
   "parent": "minecraft:block/stairs",
   "textures": {
-    "bottom": "minecraft:block/purpur_block",
-    "side": "minecraft:block/purpur_block",
-    "top": "minecraft:block/purpur_block"
+    "bottom": "minecraft:block/paving_stones_1",
+    "side": "minecraft:block/paving_stones_1",
+    "top": "minecraft:block/paving_stones_1"
   }
 }

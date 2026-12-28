@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "type=bottom": [ 
+      { "model": "minecraft:block/purpur_slab_1"},
+      { "model": "minecraft:block/purpur_slab_2"}
+    ],
+    "type=double": [
+      { "model": "minecraft:block/purpur_block_1"},
+      { "model": "minecraft:block/purpur_block_2"}
+    ],
+    "type=top": [ 
+      { "model": "minecraft:block/purpur_slab_top_1"},
+      { "model": "minecraft:block/purpur_slab_top_2"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "minecraft:block/paving_stones_1",
+    "side": "minecraft:block/paving_stones_1",
+    "top": "minecraft:block/paving_stones_1"
+  }
+}
