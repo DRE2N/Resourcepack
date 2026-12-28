@@ -1,0 +1,127 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "block/red_shrub",
+		"particle": "block/red_shrub"
+	},
+	"elements": [
+		{
+			"from": [8, 0, -2],
+			"to": [8, 17, 14],
+			"rotation": {"x": 0, "y": 90, "z": 0, "origin": [8, 0, 6]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 16], "texture": "#missing"},
+				"east": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"south": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"up": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"down": {"uv": [2, 0, 2, 16], "texture": "#missing"}
+			}
+		},
+		{
+			"from": [10, 0, 1],
+			"to": [10, 17, 17],
+			"rotation": {"x": 0, "y": 135, "z": 0, "origin": [10, 8.5, 9]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 16], "texture": "#missing"},
+				"east": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"south": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"up": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"down": {"uv": [2, 0, 2, 16], "texture": "#missing"}
+			}
+		},
+		{
+			"from": [8, 0, 0],
+			"to": [8, 17, 16],
+			"rotation": {"angle": 45, "axis": "y", "origin": [8, 8.5, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 16], "texture": "#missing"},
+				"east": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"south": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"up": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"down": {"uv": [2, 0, 2, 16], "texture": "#missing"}
+			}
+		},
+		{
+			"from": [7, 0, 0],
+			"to": [7, 17, 16],
+			"rotation": {"x": 0, "y": -180, "z": 0, "origin": [7, 0, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 16], "texture": "#missing"},
+				"east": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"south": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"up": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"down": {"uv": [2, 0, 2, 16], "texture": "#missing"}
+			}
+		},
+		{
+			"from": [8, 0, 0],
+			"to": [8, 17, 16],
+			"rotation": {"x": 0, "y": -180, "z": 30, "origin": [8, 0, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 16], "texture": "#missing"},
+				"east": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"south": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"up": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"down": {"uv": [2, 0, 2, 16], "texture": "#missing"}
+			}
+		},
+		{
+			"from": [8, 0, 0],
+			"to": [8, 17, 16],
+			"rotation": {"x": 0, "y": -180, "z": -30, "origin": [8, 0, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 16], "texture": "#missing"},
+				"east": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"south": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"up": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"down": {"uv": [2, 0, 2, 16], "texture": "#missing"}
+			}
+		},
+		{
+			"from": [0, 1, 8],
+			"to": [16, 19, 8],
+			"rotation": {"angle": 30, "axis": "x", "origin": [0, 1, 6]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"east": {"uv": [0, 0, 0, 16], "texture": "#missing"},
+				"south": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"west": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"up": {"uv": [0, 2, 16, 2], "texture": "#missing"},
+				"down": {"uv": [0, 0, 16, 0], "texture": "#missing"}
+			}
+		},
+		{
+			"from": [0, -1, 8],
+			"to": [16, 17, 8],
+			"rotation": {"angle": -30, "axis": "x", "origin": [0, -1, 6]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"east": {"uv": [0, 0, 0, 16], "texture": "#missing"},
+				"south": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"west": {"uv": [2, 0, 2, 16], "texture": "#missing"},
+				"up": {"uv": [0, 2, 16, 2], "texture": "#missing"},
+				"down": {"uv": [0, 0, 16, 0], "texture": "#missing"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "group",
+			"origin": [8, 0, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3]
+		},
+		4,
+		5,
+		6,
+		7
+	]
+}
